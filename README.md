@@ -34,6 +34,7 @@
 | [0520-detect-capital](https://github.com/Akhilpkl/Leetcode/tree/main/0520-detect-capital/) | Easy |
 | [1528-shuffle-string](https://github.com/Akhilpkl/Leetcode/tree/main/1528-shuffle-string/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Akhilpkl/Leetcode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
+| [1678-goal-parser-interpretation](https://github.com/Akhilpkl/Leetcode/tree/main/1678-goal-parser-interpretation/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |

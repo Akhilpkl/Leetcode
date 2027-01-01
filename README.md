@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Akhilpkl/Leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0268-missing-number](https://github.com/Akhilpkl/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/Akhilpkl/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Akhilpkl/Leetcode/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1528-shuffle-string](https://github.com/Akhilpkl/Leetcode/tree/main/1528-shuffle-string/) | Easy |
@@ -20,12 +21,14 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Akhilpkl/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Akhilpkl/Leetcode/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/Akhilpkl/Leetcode/tree/main/2706-buy-two-chocolates/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Akhilpkl/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
+| [0268-missing-number](https://github.com/Akhilpkl/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Akhilpkl/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/Akhilpkl/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Akhilpkl/Leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
@@ -39,6 +42,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Akhilpkl/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Akhilpkl/Leetcode/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -48,6 +52,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Akhilpkl/Leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0268-missing-number](https://github.com/Akhilpkl/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/Akhilpkl/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Akhilpkl/Leetcode/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Matrix
@@ -62,6 +67,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/Akhilpkl/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
+| [0268-missing-number](https://github.com/Akhilpkl/Leetcode/tree/main/0268-missing-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |

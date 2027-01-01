@@ -1,9 +1,8 @@
 class Solution:
     def missingNumber(self, nums: list[int]) -> int:
-        nums.sort()
+        n = len(nums)
 
-        for i in range(len(nums)):
-            if i != nums[i]:
-                return i
+        expected = n * (n + 1) // 2
+        actual = sum(nums)
 
-        return len(nums)
+        return expected - actual
